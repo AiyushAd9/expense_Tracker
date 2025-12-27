@@ -1,0 +1,93 @@
+body {
+  background-image: url('https://i.redd.it/y33m2yrs281c1.jpg');   
+  background-size: cover;                   
+  background-position: center;              
+  background-repeat: no-repeat;             
+  background-attachment: fixed;
+    font-family: Trebuchet MS;
+  }
+
+  .layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+  
+  .container {
+  margin: 0px ;   
+  width: 300px;
+  padding: 200px;
+  color: white;
+}
+
+  .expense-view {
+  margin: 1px;
+  width: 300px;
+  padding: 100px;
+  border-radius: 40px;
+  color: white;
+}
+  
+  .form input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 5px;
+  }
+
+  button {
+    transition: 0.3s;
+  }
+
+  #addBtn:hover {
+    background-color: #2196F3;
+    color: #fff;
+    transform: scale(1.07);
+  }
+  
+  #list {
+    list-style: circle;
+    padding: 10px;
+    background: black
+  }
+
+  #editBtn:hover {
+    background-color: #FF9800;
+    color: #fff;
+    transform: scale(1.07);
+  }
+  
+  
+  li {
+    background: grey;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .action-btns button {
+    transition: 0.3s;
+  }
+
+  .action-btns button:first-child:hover {
+    background-color: #4CAF50;   /* green */
+    color: white;
+    transform: scale(1.05);
+    cursor: pointer;
+  }
+
+  .action-btns button:last-child:hover {
+    background-color: #e53935;   /* red */
+    color: white;
+    transform: scale(1.05);
+    cursor: pointer;
+  }
+  
+  .action-btns button {
+    margin-left: 2px;
+  }
+  

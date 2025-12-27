@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="layout">
+
+  <div class="container">
+
+    <!-- Heading -->
+    <h1>Expense Tracker</h1>
+
+    <!-- Form Section -->
+    <div class="form">
+
+      <input type="text" id="title" placeholder="Expense Title">
+      <input type="number" id="amount" placeholder="Amount">
+      <input type="date" id="date">
+
+      <!-- Button Group -->
+      <div class="btn-group" style="text-align:center;">
+        <button id="addBtn" onclick="addExpense()">Add Expense</button>
+        <button id="editBtn" style="display:none;" onclick="updateExpense()">Update</button>
+      </div>
+    </div>
+ </div>
+
+    <div class="expense-view">
+    <!-- Total -->
+    <h1>Total Expense: ₹<span id="total">0</span></h1>
+    <!-- Expense List -->
+    <ul id="list"></ul>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
